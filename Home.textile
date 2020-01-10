@@ -3,3 +3,5 @@ Cada desarrollado tendrá que realizar una de las mejoras que jefe de proyecto
 * "Array":https://github.com/KenshinZ9/DAM-Entornos-P3/wiki/Array
 
 * "Numero":https://github.com/KenshinZ9/DAM-Entornos-P3/wiki/Numero
+
+* "String":https://github.com/KenshinZ9/DAM-Entornos-P3/wiki/String
