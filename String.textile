@@ -1,0 +1,4 @@
+Mejora-6
+Quiero un método que recoja un String y que me diga la longitud del String.
+Mejora-7
+quiero un solo método el cual recoja un String y lo escriba tanto en mayúsculas como en minúsculas.
