@@ -1,0 +1,4 @@
+Mejora-4
+Quiero que se realice un método en el que se recoge un numero y nos dice si es un numero primo.
+Mejora-5
+Quiero que se realice un método en el que se recoja un numero y nos calcule el factorial.
