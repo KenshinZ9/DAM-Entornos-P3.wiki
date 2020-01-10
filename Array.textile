@@ -1,0 +1,6 @@
+Mejora-1
+Quiero que se haga un método en el que se recoja un array y que el método me diga de todos los números del array cual es el mayor.
+Mejora-2
+Quiero que se haga un método en el que se recoja un array y que el método me diga de todos los números del array cual es el menor.
+Mejora-3
+Quiero que se realice un método que recoja un array que calcule la mediana de los números que contenga.
